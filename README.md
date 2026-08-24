@@ -20,6 +20,8 @@ El sitio ha sido diseñado con los más altos estándares de calidad visual, jer
 ### INCLUIDO EN EL MVP (Portal Público)
 - **Portal Institucional Completo:** Página principal (Home), Presentación Institucional, Oferta Académica, Ingreso, Estudiantes, Docentes, Vinculación Tecnológica, Noticias, Contacto y Página 404 personalizada.
 - **Vistas Detalladas:** Plantillas para el detalle de cada Tecnicatura Superior (`/oferta-academica/[slug]`) y artículo periodístico (`/noticias/[slug]`).
+- **Despliegue Estático y GitHub Pages:** Configurado con `output: 'export'` para generación 100% estática (HTML/CSS/JS) sin dependencia de un servidor Node.js en tiempo de ejecución.
+- **Flujo de Integración Continua (CI/CD):** Workflow de GitHub Actions (`.github/workflows/deploy.yml`) para despliegue automático en GitHub Pages en cada push a `main`.
 - **Identidad Visual Provisoria:** Integración del escudo institucional oficial provisorio ("ISFT N°195 LIMA BS.AS") y paleta de colores institucional (`#0A2540`).
 - **Fotografía de Alta Calidad:** Recursos visuales de laboratorio, talleres e ingeniería con registro de licencias en `IMAGE-LICENSES.md`.
 - **SEO & Accesibilidad:** Metadata dinámica, OpenGraph, JSON-LD (`EducationalOrganization`), mapa del sitio (`sitemap.xml`) y `robots.txt`.
@@ -36,7 +38,7 @@ El sitio ha sido diseñado con los más altos estándares de calidad visual, jer
 
 ## 3. Tecnologías Utilizadas
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router, React Server Components)
+- **Framework:** [Next.js](https://nextjs.org/) (App Router, Static HTML Export)
 - **Lenguaje:** [TypeScript](https://www.typescriptlang.org/) (Strict type-checking)
 - **Estilos:** [Tailwind CSS v4](https://tailwindcss.com/)
 - **Iconografía:** [Lucide React](https://lucide.dev/)
@@ -53,11 +55,11 @@ El sitio ha sido diseñado con los más altos estándares de calidad visual, jer
 
 ### Instalación
 ```bash
-# Clonar el repositorio (si aplica)
+# Clonar el repositorio
 git clone https://github.com/atdotslash/isft195.git
 cd isft195
 
-# Cancelar o limpiar cache previa si existieran bloqueos
+# Instalación de dependencias
 npm install
 ```
 
@@ -69,15 +71,11 @@ npm install
   ```
   Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-- **Compilación para Producción:**
+- **Compilación Estática para GitHub Pages (`/out`):**
   ```bash
   npm run build
   ```
-
-- **Iniciar en Modo Producción:**
-  ```bash
-  npm start
-  ```
+  Genera el sitio web 100% estático listo para cualquier servidor o CDN en el directorio `out/`.
 
 - **Verificación de Linter:**
   ```bash
@@ -91,10 +89,25 @@ npm install
 
 ---
 
-## 5. Estructura de Archivos del Proyecto
+## 5. Despliegue en GitHub Pages
+
+El proyecto incluye una configuración automatizada via GitHub Actions en `.github/workflows/deploy.yml`.
+
+### Funcionamiento del Despliegue Automático
+1. Cada `push` a la rama `main` activa el flujo de trabajo.
+2. GitHub Actions instala las dependencias mediante `npm ci`.
+3. Ejecuta `npm run build` para exportar las páginas estáticas en el directorio `out/`.
+4. Publica automáticamente el resultado en GitHub Pages.
+
+---
+
+## 6. Estructura de Archivos del Proyecto
 
 ```
 isft195/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                  # Workflow de despliegue automático a GitHub Pages
 ├── public/
 │   ├── images/
 │   │   ├── isft195-shield.png          # Escudo oficial provisorio
@@ -142,7 +155,7 @@ isft195/
 
 ---
 
-## 6. Guía para la Actualización de Datos Institucionales
+## 7. Guía para la Actualización de Datos Institucionales
 
 Toda la información del sitio se encuentra desacoplada de la interfaz gráfica dentro de archivos de datos centralizados:
 
@@ -157,18 +170,9 @@ Toda la información del sitio se encuentra desacoplada de la interfaz gráfica 
 
 ---
 
-## 7. Reemplazo de Imágenes y Logotipo
+## 8. Reemplazo de Imágenes y Logotipo
 
 Para actualizar las imágenes por las fotografías oficiales del campus y autoridades:
 1. Reemplazar los archivos correspondientes en `public/images/` manteniendo la misma denominación.
 2. O modificar las rutas en `src/lib/site-config.ts`.
 3. Consultar `IMAGE-LICENSES.md` para más información.
-
----
-
-## 8. Próximas Fases del Proyecto
-
-1. Aprobación oficial del contenido académico y normativo por parte de la Dirección.
-2. Despliegue en producción bajo el dominio `https://isft195.edu.ar`.
-3. Integración de la plataforma de correo institucional.
-4. Implementación del Campus Virtual y entorno de autogestión estudiantil.
