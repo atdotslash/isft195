@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],""]
+3:I[97367,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],"MetadataBoundary"]
+7:X
+1c:X
+1c:C
+0:{"buildId":"X8YUCriP0apbRyvcjNZO8","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-[70vh] flex items-center justify-center py-16 bg-slate-50","children":["$","div",null,{"className":"mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 ","children":["$","div",null,{"className":"max-w-md mx-auto text-center space-y-6 p-8 rounded-2xl bg-white border border-slate-200 shadow-sm","children":[["$","div",null,{"className":"p-4 rounded-full bg-blue-50 text-blue-700 w-fit mx-auto","children":["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-triangle-alert h-10 w-10 text-blue-600","children":[["$","path","wmoenq",{"d":"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"}],["$","path","juzpu7",{"d":"M12 9v4"}],["$","path","p32p05",{"d":"M12 17h.01"}],"$undefined"]}]}],["$","div",null,{"className":"space-y-2","children":[["$","span",null,{"className":"text-4xl font-extrabold text-[#0A2540] font-mono","children":"404"}],["$","h1",null,{"className":"text-xl font-bold text-[#0A2540]","children":"Página no encontrada"}],["$","p",null,{"className":"text-xs sm:text-sm text-slate-600 leading-relaxed","children":"La página que estás buscando no existe, fue movida o se encuentra temporalmente fuera de servicio."}]]}],["$","div",null,{"className":"pt-2 flex flex-col sm:flex-row items-center justify-center gap-3","children":["$","$L2",null,{"href":"/","className":"inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none active:scale-[0.99] px-4 py-2.5 text-sm sm:text-base bg-[#0A2540] hover:bg-[#0F2942] text-white shadow-md hover:shadow-lg focus:ring-blue-600 border border-transparent w-full gap-2","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":24,"height":24,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-house h-4 w-4","children":[["$","path","5wwlr5",{"d":"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"}],["$","path","1d0kgt",{"d":"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],"$undefined"]}],["$","span",null,{"children":"Volver al inicio"}]]}]}]]}]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ISFT N.º 195 | Instituto Superior de Formación Técnica N.º 195"}],["$","meta","1",{"name":"description","content":"Portal Web Institucional del Instituto Superior de Formación Técnica N.º 195 (Lima, Zárate, BA; CUE 0622098). Formación técnica superior pública y gratuita."}],["$","meta","2",{"name":"author","content":"Instituto Superior de Formación Técnica N.º 195"}],["$","meta","3",{"name":"keywords","content":"ISFT 195,ISFT N° 195,Instituto Superior de Formación Técnica 195,Lima Zárate,Educación Superior Técnica,Tecnicaturas Superiores,Seguridad e Higiene en el Trabajo,Análisis de Sistemas,Mantenimiento Industrial,Logística,Provincia de Buenos Aires,CUE 0622098"}],["$","meta","4",{"name":"creator","content":"Instituto Superior de Formación Técnica N.º 195"}],["$","meta","5",{"name":"publisher","content":"Dirección General de Cultura y Educación — Provincia de Buenos Aires"}],["$","meta","6",{"name":"robots","content":"index, follow"}],["$","meta","7",{"property":"og:title","content":"ISFT N.º 195 — Portal Web Institucional"}],["$","meta","8",{"property":"og:description","content":"Formación técnica superior de excelencia para los desafíos productivos y tecnológicos en Lima y el Partido de Zárate."}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17"]}]}]}],"$L18"]}],"isPartial":"$@19","staleTime":"$7","varyParams":null},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$7","varyParams":"$1c"}],"isUpgradeableISRFallback":false,"a":"$@1d","rootVaryParams":null,"needsRuntimeRequest":"$@1e"}
+1f:I[27201,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],"IconMark"]
+20:I[39756,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],"default"]
+21:I[37457,["/_next/static/chunks/0cg3453xrjneh.js","/_next/static/chunks/06xrufbep3cgl.js"],"default"]
+5:null
+a:["$","meta","9",{"property":"og:url","content":"https://isft195.edu.ar/"}]
+b:["$","meta","10",{"property":"og:site_name","content":"Instituto Superior de Formación Técnica N.º 195"}]
+c:["$","meta","11",{"property":"og:locale","content":"es_AR"}]
+d:["$","meta","12",{"property":"og:image","content":"https://isft195.edu.ar/images/hero-campus-placeholder.jpg"}]
+e:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+f:["$","meta","14",{"property":"og:image:height","content":"630"}]
+10:["$","meta","15",{"property":"og:image:alt","content":"Instituto Superior de Formación Técnica N.º 195"}]
+11:["$","meta","16",{"property":"og:type","content":"website"}]
+12:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+13:["$","meta","18",{"name":"twitter:title","content":"ISFT N.º 195 — Portal Institucional"}]
+14:["$","meta","19",{"name":"twitter:description","content":"Educación Técnica Superior Pública en Lima, Zárate. CUE 0622098."}]
+15:["$","meta","20",{"name":"twitter:image","content":"https://isft195.edu.ar/images/hero-campus-placeholder.jpg"}]
+16:["$","link","21",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+17:["$","$L1f","22",{}]
+18:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1a:["$","$1","c",{"children":[null,["$","$L20",null,{"parallelRouterKey":"children","template":["$","$L21",null,{}]}]]}]
+1e:true
+7:300
+7:C
+1d:0
+19:"$undefined"
+1b:"$undefined"
+6:"$undefined"
